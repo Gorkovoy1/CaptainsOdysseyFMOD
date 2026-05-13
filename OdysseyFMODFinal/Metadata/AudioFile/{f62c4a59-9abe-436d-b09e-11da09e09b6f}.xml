@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{f62c4a59-9abe-436d-b09e-11da09e09b6f}">
+		<property name="assetPath">
+			<value>UISfx/click_switch.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>2.4939909297052156</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{f2f3003c-e3ea-4e33-ad58-05a4dbf17fdf}</destination>
+		</relationship>
+	</object>
+</objects>

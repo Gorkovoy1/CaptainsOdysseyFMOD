@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{0162f0fc-0d3f-42f9-a647-29eb7ac23b88}">
+		<property name="assetPath">
+			<value>CaptainSFX/AGCaptainDeath2.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>6.0200453514739225</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{f2f3003c-e3ea-4e33-ad58-05a4dbf17fdf}</destination>
+		</relationship>
+	</object>
+</objects>

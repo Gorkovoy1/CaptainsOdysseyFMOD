@@ -1,0 +1,583 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &-8900041879011484078
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/Rewind
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/Rewind
+  Guid:
+    Data1: -653852757
+    Data2: 1178317379
+    Data3: 165512343
+    Data4: 1017107579
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8692581817067617354
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/CaptainDamage
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/CaptainDamage
+  Guid:
+    Data1: -313480419
+    Data2: 1099850327
+    Data3: -2020177771
+    Data4: 1979405857
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-8620840037179019609
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/MUSIC.bank
+  m_EditorClassIdentifier: 
+  Path: C:/Users/Andrei/Documents/CAPTAINFMOD/OdysseyFMODFinal/FMODProject/Desktop/MUSIC.bank
+  Name: MUSIC
+  StudioPath: bank:/MUSIC
+  lastModified: 639141245170840346
+  FileSizes:
+  - Name: 
+    Value: 3806944
+  Exists: 1
+--- !u!114 &-7743671502466684219
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/MissionMusic
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/MissionMusic
+  Guid:
+    Data1: -1080648642
+    Data2: 1298202127
+    Data3: 1889296523
+    Data4: -171676419
+  Banks:
+  - {fileID: -8620840037179019609}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters:
+  - {fileID: 1700739875929807091}
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 169896
+--- !u!114 &-7259814684910819193
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.bank
+  m_EditorClassIdentifier: 
+  Path: C:/Users/Andrei/Documents/CAPTAINFMOD/OdysseyFMODFinal/FMODProject/Desktop/Master.bank
+  Name: Master
+  StudioPath: bank:/Master
+  lastModified: 639141245159000413
+  FileSizes:
+  - Name: 
+    Value: 1378
+  Exists: 1
+--- !u!114 &-6176073697791716728
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/BossDeath
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/BossDeath
+  Guid:
+    Data1: -87550968
+    Data2: 1088721981
+    Data3: -1420616287
+    Data4: -1186224969
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-6120426632750322906
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/ProjectileBaby
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/ProjectileBaby
+  Guid:
+    Data1: -231452457
+    Data2: 1288904159
+    Data3: -1972147276
+    Data4: -1494785386
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-5783281552317427127
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Menu/MenuMusic
+  m_EditorClassIdentifier: 
+  Path: event:/Menu/MenuMusic
+  Guid:
+    Data1: -831316328
+    Data2: 1197040910
+    Data3: -410933571
+    Data4: 1204751374
+  Banks:
+  - {fileID: -8620840037179019609}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 40056
+--- !u!114 &-5315743150269741777
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/ProjectileDefault
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/ProjectileDefault
+  Guid:
+    Data1: 1906706943
+    Data2: 1089400315
+    Data3: 318603932
+    Data4: -310465341
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-3652434078155354477
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/Heal
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/Heal
+  Guid:
+    Data1: -306701481
+    Data2: 1186742859
+    Data3: 1622583937
+    Data4: 1278443718
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &-933234223616494345
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/SFX.bank
+  m_EditorClassIdentifier: 
+  Path: C:/Users/Andrei/Documents/CAPTAINFMOD/OdysseyFMODFinal/FMODProject/Desktop/SFX.bank
+  Name: SFX
+  StudioPath: bank:/SFX
+  lastModified: 639141251174430925
+  FileSizes:
+  - Name: 
+    Value: 496128
+  Exists: 1
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d32cf7c32a3ed8347bac48ef5ed56d82, type: 3}
+  m_Name: FMODStudioCache
+  m_EditorClassIdentifier: 
+  EditorBanks:
+  - {fileID: 6830173241692918212}
+  - {fileID: -7259814684910819193}
+  - {fileID: -8620840037179019609}
+  - {fileID: -933234223616494345}
+  EditorEvents:
+  - {fileID: -5783281552317427127}
+  - {fileID: 1089072744014011378}
+  - {fileID: -7743671502466684219}
+  - {fileID: 744523599824258868}
+  - {fileID: -6176073697791716728}
+  - {fileID: -8692581817067617354}
+  - {fileID: 1762032222635809299}
+  - {fileID: -3652434078155354477}
+  - {fileID: 9071853172268132985}
+  - {fileID: 6941880507275576585}
+  - {fileID: -5315743150269741777}
+  - {fileID: 8930906605179648776}
+  - {fileID: -6120426632750322906}
+  - {fileID: -8900041879011484078}
+  - {fileID: 4939781516441811146}
+  EditorParameters: []
+  MasterBanks:
+  - {fileID: -7259814684910819193}
+  StringsBanks:
+  - {fileID: 6830173241692918212}
+  cacheVersion: 131859
+  cacheTime: 639141251174430925
+  SerializableEventsDict:
+  - key: event:/Menu/MenuMusic
+    index: 0
+  - key: event:/Menu/ButtonClick
+    index: 1
+  - key: event:/Mission/MissionMusic
+    index: 2
+  - key: event:/Mission/Explosion
+    index: 3
+  - key: event:/Mission/BossDeath
+    index: 4
+  - key: event:/Mission/CaptainDamage
+    index: 5
+  - key: event:/Mission/CaptainDeath
+    index: 6
+  - key: event:/Mission/Heal
+    index: 7
+  - key: event:/Mission/ClockDrop
+    index: 8
+  - key: event:/Mission/BossDamage
+    index: 9
+  - key: event:/Mission/ProjectileDefault
+    index: 10
+  - key: event:/Mission/BossSpawn
+    index: 11
+  - key: event:/Mission/ProjectileBaby
+    index: 12
+  - key: event:/Mission/Rewind
+    index: 13
+  - key: event:/Mission/BossMusic
+    index: 14
+--- !u!114 &744523599824258868
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/Explosion
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/Explosion
+  Guid:
+    Data1: 1334057711
+    Data2: 1100474847
+    Data3: 1102305416
+    Data4: -130236172
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1089072744014011378
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Menu/ButtonClick
+  m_EditorClassIdentifier: 
+  Path: event:/Menu/ButtonClick
+  Guid:
+    Data1: 1036690848
+    Data2: 1308737068
+    Data3: 1757542072
+    Data4: -1013999226
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &1700739875929807091
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fecb8ef7f94ca804a8ab72049b86782e, type: 3}
+  m_Name: parameter:/MissionMusic/AgeStatePitch
+  m_EditorClassIdentifier: 
+  Name: AgeStatePitch
+  StudioPath: 
+  Min: 0
+  Max: 3
+  Default: 2
+  ID:
+    data1: 1905527753
+    data2: 4166209804
+  Type: 1
+  IsGlobal: 0
+  Labels: []
+  Exists: 1
+--- !u!114 &1762032222635809299
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/CaptainDeath
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/CaptainDeath
+  Guid:
+    Data1: 1748988228
+    Data2: 1311283546
+    Data3: 1185022131
+    Data4: 936410194
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &4939781516441811146
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/BossMusic
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/BossMusic
+  Guid:
+    Data1: 378038254
+    Data2: 1203556183
+    Data3: -1338387070
+    Data4: -1626688843
+  Banks:
+  - {fileID: -8620840037179019609}
+  IsStream: 1
+  Is3D: 0
+  IsOneShot: 0
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 73714
+--- !u!114 &6830173241692918212
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c18180ecb35941f4682ae60107b85b7c, type: 3}
+  m_Name: bank:/Master.strings.bank
+  m_EditorClassIdentifier: 
+  Path: C:/Users/Andrei/Documents/CAPTAINFMOD/OdysseyFMODFinal/FMODProject/Desktop/Master.strings.bank
+  Name: Master.strings
+  StudioPath: bank:/Master.strings
+  lastModified: 639141245159020583
+  FileSizes:
+  - Name: 
+    Value: 1642
+  Exists: 1
+--- !u!114 &6941880507275576585
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/BossDamage
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/BossDamage
+  Guid:
+    Data1: -228139784
+    Data2: 1104249032
+    Data3: -651784822
+    Data4: -144414676
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &8930906605179648776
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/BossSpawn
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/BossSpawn
+  Guid:
+    Data1: 1765957887
+    Data2: 1152776602
+    Data3: -1316193119
+    Data4: -2038866537
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0
+--- !u!114 &9071853172268132985
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: ceb653cd98e289a4e8697a1af55201f2, type: 3}
+  m_Name: event:/Mission/ClockDrop
+  m_EditorClassIdentifier: 
+  Path: event:/Mission/ClockDrop
+  Guid:
+    Data1: 697876940
+    Data2: 1156912733
+    Data3: -1250077807
+    Data4: 332466353
+  Banks:
+  - {fileID: -933234223616494345}
+  IsStream: 0
+  Is3D: 0
+  IsOneShot: 1
+  Parameters: []
+  MinDistance: 1
+  MaxDistance: 20
+  Length: 0

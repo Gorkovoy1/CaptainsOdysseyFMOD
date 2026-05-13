@@ -1,0 +1,151 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &7944318422455916226
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 8050915210415622422}
+  - component: {fileID: 6930511364312408092}
+  m_Layer: 0
+  m_Name: SoundManager
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &8050915210415622422
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7944318422455916226}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 4.51151, y: -0.1252, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &6930511364312408092
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 7944318422455916226}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 97904fa6304efb04597c1c24d60082c4, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  buttonClickSFX:
+    Guid:
+      Data1: 1036690848
+      Data2: 1308737068
+      Data3: 1757542072
+      Data4: -1013999226
+    Path: event:/Menu/ButtonClick
+  explosionSFX:
+    Guid:
+      Data1: 1334057711
+      Data2: 1100474847
+      Data3: 1102305416
+      Data4: -130236172
+    Path: event:/Mission/Explosion
+  projectileDefaultSFX:
+    Guid:
+      Data1: 1906706943
+      Data2: 1089400315
+      Data3: 318603932
+      Data4: -310465341
+    Path: event:/Mission/ProjectileDefault
+  projectileOldSFX:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  projectileTeenSFX:
+    Guid:
+      Data1: 1906706943
+      Data2: 1089400315
+      Data3: 318603932
+      Data4: -310465341
+    Path: event:/Mission/ProjectileDefault
+  projectileBabySFX:
+    Guid:
+      Data1: 0
+      Data2: 0
+      Data3: 0
+      Data4: 0
+    Path: 
+  projectileClockSFX:
+    Guid:
+      Data1: 1906706943
+      Data2: 1089400315
+      Data3: 318603932
+      Data4: -310465341
+    Path: event:/Mission/ProjectileDefault
+  healSFX:
+    Guid:
+      Data1: -306701481
+      Data2: 1186742859
+      Data3: 1622583937
+      Data4: 1278443718
+    Path: event:/Mission/Heal
+  clockDropSFX:
+    Guid:
+      Data1: 697876940
+      Data2: 1156912733
+      Data3: -1250077807
+      Data4: 332466353
+    Path: event:/Mission/ClockDrop
+  captainDeathSFX:
+    Guid:
+      Data1: 1748988228
+      Data2: 1311283546
+      Data3: 1185022131
+      Data4: 936410194
+    Path: event:/Mission/CaptainDeath
+  captainDamageSFX:
+    Guid:
+      Data1: -313480419
+      Data2: 1099850327
+      Data3: -2020177771
+      Data4: 1979405857
+    Path: event:/Mission/CaptainDamage
+  bossSpawnSFX:
+    Guid:
+      Data1: 1765957887
+      Data2: 1152776602
+      Data3: -1316193119
+      Data4: -2038866537
+    Path: event:/Mission/BossSpawn
+  bossDamageSFX:
+    Guid:
+      Data1: -228139784
+      Data2: 1104249032
+      Data3: -651784822
+      Data4: -144414676
+    Path: event:/Mission/BossDamage
+  bossDeathSFX:
+    Guid:
+      Data1: -87550968
+      Data2: 1088721981
+      Data3: -1420616287
+      Data4: -1186224969
+    Path: event:/Mission/BossDeath
+  rewindSFX:
+    Guid:
+      Data1: -653852757
+      Data2: 1178317379
+      Data3: 165512343
+      Data4: 1017107579
+    Path: event:/Mission/Rewind

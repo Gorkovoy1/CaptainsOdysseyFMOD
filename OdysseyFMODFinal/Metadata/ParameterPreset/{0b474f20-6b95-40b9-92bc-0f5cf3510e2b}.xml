@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="ParameterPreset" id="{0b474f20-6b95-40b9-92bc-0f5cf3510e2b}">
+		<property name="name">
+			<value>AgeStatePitch</value>
+		</property>
+		<relationship name="folder">
+			<destination>{493985d2-928f-48e4-8aee-ec289b620edc}</destination>
+		</relationship>
+		<relationship name="parameter">
+			<destination>{2d1051a2-dfa3-4886-9d1d-7865b6168290}</destination>
+		</relationship>
+	</object>
+	<object class="GameParameter" id="{2d1051a2-dfa3-4886-9d1d-7865b6168290}">
+		<property name="parameterType">
+			<value>1</value>
+		</property>
+		<property name="maximum">
+			<value>4</value>
+		</property>
+		<property name="initialValue">
+			<value>2</value>
+		</property>
+		<property name="isExposedRecursively">
+			<value>false</value>
+		</property>
+	</object>
+</objects>
